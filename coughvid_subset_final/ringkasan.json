@@ -1,0 +1,17 @@
+{
+  "dataset": "COUGHVID v3 final subset for KA dry vs wet cough classification",
+  "recordings": 2188,
+  "dry": 1678,
+  "wet": 510,
+  "audio_format": "FLAC",
+  "sample_rate_hz": 16000,
+  "channels": 1,
+  "total_duration_seconds": 18320.946,
+  "filtering": "Expert dry/wet label present, no conflicting expert label, quality not poor/no_cough, audio present",
+  "source_funnel": {
+    "all_recordings": 34434,
+    "expert_labelled": 2350,
+    "non_conflicting": 2306,
+    "final": 2188
+  }
+}
